@@ -1,4 +1,3 @@
-## Introduction
 I've been spending a lot of time looking for Domain Driven Design sample around the web, even bought some books about the subject and even tried to find some training on site like Pluralsight.
 
 When you ask around, most of the time you'll also always get the same answer or the same example. The general message is that you can't demonstrate it, because you need a business process. It's also why you'll mostly only see the EShop sample around, because it's a popular business process that everyone probably already experienced in their live.
@@ -10,5 +9,3 @@ With all that being said, the point of this repository will be to try and demons
 Since we can't really demonstrate how we can use DDD without a business process, I will need to use a real life business operation scenario. It's something that you may have already worked in while you were a student with a part time job, or you probably even purchased there recently.
 
 It's about a **Fast food restaurant**!
-
-
