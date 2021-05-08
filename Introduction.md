@@ -8,4 +8,4 @@ With all that being said, the point of this repository will be to try and demons
 
 Since we can't really demonstrate how we can use DDD without a business process, I will need to use a real life business operation scenario. It's something that you may have already worked in while you were a student with a part time job, or you probably even purchased there recently.
 
-It's about a **Fast food restaurant**!
+It's about a **Fast food restaurant** 🍔🌭!
